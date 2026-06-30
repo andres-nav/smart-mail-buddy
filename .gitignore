@@ -17,7 +17,8 @@ __pycache__/
 !.env.example
 
 # Local PoC outputs (curated example outputs are kept under docs/)
-docs/*_filledTEST.pdf
+docs/*TEST.pdf
 
 # OS
 .DS_Store
+/.auctex-auto/
