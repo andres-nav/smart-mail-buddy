@@ -78,16 +78,12 @@ filled / correctly blank / incorrect) and appends results to
 `docs/benchmarkTemp<temp>.xlsx`, one row per model. Included results cover temperatures 0.0
 and 0.6 across Llama 4 Maverick/Scout, Llama 3.3 70B, and Qwen-QwQ 32B.
 
-## Notes
+## Cite
 
-- **No secrets committed:** the WorkMail password comes from `WORKMAIL_USER_PASSWORD` (use
-  Secrets Manager in production). Sample data is synthetic — `docs/dni.jpg` is a specimen and
-  fields use placeholders like `test@example.com`.
-- The WorkMail custom-resource provider uses broad IAM (`resources: ["*"]`); scope it down
-  before non-experimental use.
-- **No license file yet** — add one (e.g. MIT) before publishing.
+This work was done the following paper [], please cite it:
 
-## Future work
+```bib
 
-End-to-end OCR→LLM→fill in the Lambda; domain-specialized agents (medicine, law, education);
-more document types (`.docx`, `.pptx`).
+```
+
+`
