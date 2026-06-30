@@ -1,0 +1,23 @@
+# Node / TypeScript / CDK
+node_modules/
+dist/
+cdk.out/
+.build/
+*.tsbuildinfo
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local PoC outputs (curated example outputs are kept under docs/)
+docs/*_filledTEST.pdf
+
+# OS
+.DS_Store

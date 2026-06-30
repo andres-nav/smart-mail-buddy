@@ -1,5 +1,5 @@
 from .AWSRekognitionOCR import AWSRekognitionOCR
 from .EasyOCR import EasyOCR
-from .TessseractOCR import TesseractOCR
+from .TesseractOCR import TesseractOCR
 
 __all__ = ["AWSRekognitionOCR", "EasyOCR", "TesseractOCR"]

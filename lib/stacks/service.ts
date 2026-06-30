@@ -11,7 +11,9 @@ stackName: this.stackName,
       organizationName: "EmailAttachmentProcessor",
       userName: "processor",
       userEmail: "processor@example.com",
-      userPassword: "SecurePassword123!",  // Use AWS Secrets Manager in production
+      // Sourced from env so no secret is committed; if unset, the user is not created.
+      // Use AWS Secrets Manager in production.
+      userPassword: process.env.WORKMAIL_USER_PASSWORD,
     });
   }
 }

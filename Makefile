@@ -21,7 +21,7 @@ install:
 		echo "Creating virtual environment..."; \
 		python3.12 -m venv $(VENV_PATH); \
 	fi
-	@$(VENV_PATH)/bin/pip3 install -r requirements.txt
+	@$(VENV_PATH)/bin/pip3 install -r lambda/requirements-dev.txt
 
 .PHONY: clean
 clean:
